@@ -1,8 +1,10 @@
-# WhatsApp MCP server, on Meta's official API
+# Free WhatsApp MCP server, on Meta's official API
 
-**Connect ChatGPT, Claude, Cursor or any other AI to WhatsApp Business, with one address: `https://api.messagingme.app/mcp`.** Nothing to install, no key to create. Your AI connects your business number, writes and sends messages, builds an AI agent that answers your customers, and reads your figures.
+**Free for 100 contacts, with no time limit. Connect the number of your WhatsApp Business app and [keep the app on your phone](https://app.messagingme.fr/en/whatsapp-coexistence/).** Your AI works on the same number: ChatGPT, Claude, Cursor or any other.
 
-It runs on the official WhatsApp API, and it is free for 100 contacts, with no time limit. This page is maintained by [Messaging Me](https://app.messagingme.fr/en/whatsapp-mcp/), which hosts the server.
+One address to add: `https://api.messagingme.app/mcp`. Nothing to install, no key to create. Your AI connects your number, writes and sends messages, builds an AI agent that answers your customers, and reads your figures.
+
+It runs on the official WhatsApp API. Meta charges its messages separately. This page is maintained by [Messaging Me](https://app.messagingme.fr/en/whatsapp-mcp/), which hosts the server.
 
 ## Connect your AI in three steps
 
